@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>机械制造技术基础 AI 辅助教学互动平台</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark">M</span>
+        <span>
+          <strong>机械制造技术基础</strong>
+          <small>AI 辅助教学互动平台</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="主导航">
+        <a href="#teacher">教师入口</a>
+        <a href="#student">学生入口</a>
+        <a href="#resources">教学资料</a>
+        <a href="#interaction">互动交流</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="view active">
+        <div class="hero">
+          <img src="./mechanical-ai-hero.png" alt="AI 辅助机械制造课程教学场景" />
+          <div class="hero-overlay">
+            <p class="eyebrow">University Course Platform</p>
+            <h1>机械制造技术基础</h1>
+            <p>面向教师备课、学生学习、作业评阅、答疑交流与教学评价的一体化 AI 辅助教学空间。</p>
+            <div class="hero-actions">
+              <a class="primary" href="#teacher">教师入口</a>
+              <a class="secondary" href="#student">学生入口</a>
+            </div>
+          </div>
+        </div>
+
+        <section class="quick-grid" aria-label="平台入口">
+          <a class="entry-card" href="#teacher">
+            <span class="icon">T</span>
+            <strong>教师工作台</strong>
+            <small>资料发布、批改作业、成绩评阅、教学分析</small>
+          </a>
+          <a class="entry-card" href="#student">
+            <span class="icon">S</span>
+            <strong>学生学习台</strong>
+            <small>课程学习、智能答疑、作业提交、成绩查看</small>
+          </a>
+          <a class="entry-card" href="#resources">
+            <span class="icon">R</span>
+            <strong>教学资料区</strong>
+            <small>课件、案例、实验指导、制造工艺文件</small>
+          </a>
+          <a class="entry-card" href="#interaction">
+            <span class="icon">I</span>
+            <strong>交流与评价</strong>
+            <small>讨论、咨询、建议、教学评价与反馈闭环</small>
+          </a>
+        </section>
+      </section>
+
+      <section id="teacher" class="view">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Teacher Portal</p>
+            <h2>教师入口</h2>
+            <p>围绕课前备课、课中互动、课后批改与质量改进配置教师端功能。</p>
+          </div>
+          <a class="text-link" href="#home">返回首页</a>
+        </div>
+        <div class="module-grid" data-group="teacher"></div>
+      </section>
+
+      <section id="student" class="view">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Student Portal</p>
+            <h2>学生入口</h2>
+            <p>支持学生自主学习、AI 伴学答疑、任务提交、成绩查看与学习改进。</p>
+          </div>
+          <a class="text-link" href="#home">返回首页</a>
+        </div>
+        <div class="module-grid" data-group="student"></div>
+      </section>
+
+      <section id="resources" class="view">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Course Repository</p>
+            <h2>教学资料区</h2>
+            <p>按课程章节、实验项目、工艺案例与 AI 学习资源组织文件夹。</p>
+          </div>
+          <a class="text-link" href="#home">返回首页</a>
+        </div>
+        <div class="module-grid" data-group="resources"></div>
+      </section>
+
+      <section id="interaction" class="view">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Communication & Quality</p>
+            <h2>互动交流与教学评价</h2>
+            <p>让学生问题、教师反馈、课程建议和教学评价形成可追踪闭环。</p>
+          </div>
+          <a class="text-link" href="#home">返回首页</a>
+        </div>
+        <div class="module-grid" data-group="interaction"></div>
+      </section>
+    </main>
+
+    <aside class="drawer" aria-hidden="true">
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+        <button class="close" type="button" aria-label="关闭">×</button>
+        <p class="eyebrow" id="drawerKicker">文件存放区</p>
+        <h3 id="drawerTitle"></h3>
+        <p id="drawerDesc"></p>
+        <div class="folder-bar">
+          <span>课程平台 / <b id="folderPath"></b></span>
+          <button type="button">新建文件夹</button>
+        </div>
+        <div class="file-zone">
+          <div class="upload-box">
+            <strong>拖放或上传文件</strong>
+            <span>支持 PDF、PPT、Word、图片、视频、CAD/CAM 文件、作业压缩包与评分表。</span>
+          </div>
+          <ul id="fileList"></ul>
+        </div>
+        <div class="ai-box">
+          <strong>AI 辅助能力</strong>
+          <p id="aiHint"></p>
+        </div>
+      </div>
+    </aside>
+
+    <footer>
+      <span>机械制造技术基础 AI 辅助教学互动平台</span>
+      <span>适用于静态网页发布，可扩展数据库、登录认证与文件服务。</span>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
